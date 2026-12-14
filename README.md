@@ -1,16 +1,54 @@
-## Hi there 👋
+# Olá, eu sou o Henrique 👋
 
-<!--
-**henrique-camerlengo/henrique-camerlengo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Implantação Jr.** na New Standard Software, com foco em **migração de dados, SQL e BI**, em transição para **Engenharia de Dados**.
 
-Here are some ideas to get you started:
+Sou recém-formado em Engenharia da Computação e venho de uma trajetória multidisciplinar: engenharia civil, agronegócio e marketing digital. Esse caminho me deu uma base analítica forte e o hábito de transformar dado bagunçado em informação confiável.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 O que eu faço no dia a dia
+
+- Apoio em migração, ingestão e validação de dados de sistemas legados para ERP (limpeza, padronização, deduplicação e carga)
+- Consultas e tratamento de dados em bancos relacionais
+- Apoio na construção de pipelines de dados para alimentar relatórios de BI
+- Treinamento de usuários e acompanhamento até a estabilização do ambiente
+
+## 🧰 Tecnologias
+
+- **Bancos de dados:** PostgreSQL · MySQL · Firebird · SQL Server · Access
+- **Linguagens e ETL:** SQL · Python (Pandas, NumPy) · Power Query
+- **Cloud e dados:** AWS (S3, Lambda, Glue) · Data Lake · Airflow (conceitos) · dbt (em estudo)
+- **BI e relatórios:** Power BI · Looker Studio · FastReport
+- **Ferramentas:** DBeaver · Git/GitHub · VS Code · Jupyter
+
+## 📂 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| [migracao-dados-sql](https://github.com/henrique-camerlengo/migracao-dados-sql) | Migração de cadastro de clientes de um sistema legado para um layout padronizado, com SQL e dados fictícios |
+
+**Em construção:**
+
+- `etl-planilhas-python`: scripts de limpeza e unificação de planilhas
+- `sql-exercicios`: exercícios de SQL, de CREATE/INSERT até window functions e CTEs
+- `modelagem-biblioteca-sql`: modelagem relacional completa, dicionário de dados, views e consultas analíticas
+- `pipeline-ibge-sidra`: pipeline de dados ponta a ponta com dados públicos do IBGE
+
+## 🛤️ De onde eu venho
+
+- **2025 – hoje:** Analista de Implantação Jr. (promovido de Assistente de Implantação)
+- **2024:** Dashboards em Looker Studio com GA4 e SQL, e automação de relatórios
+- **2023 – 2024:** Estágio na Syngenta Seeds, com Power BI integrado a SQL, Power Apps e Power Automate
+- **2019 – 2021:** Engenharia civil, com levantamento de quantitativos e controle de qualidade, a base analítica que me levou para dados
+
+## 🎓 Formação
+
+- Engenharia da Computação, UNIFATECIE (2022–2026)
+- Cloud Fundamentals, Administration and Solution Architect, FIAP (2026)
+- Big Data & Analytics, FIAP (2025)
+
+## 🎯 Objetivo
+
+Crescer na área de dados (engenharia de dados e BI), aplicando na prática o que aprendo em projetos reais, sempre com dados fictícios ou públicos neste GitHub.
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/hcamerlengo](https://www.linkedin.com/in/hcamerlengo/)
