@@ -24,10 +24,10 @@ Sou recém-formado em Engenharia da Computação e venho de uma trajetória mult
 | Projeto | Descrição |
 |---|---|
 | [migracao-dados-sql](https://github.com/henrique-camerlengo/migracao-dados-sql) | Migração de cadastro de clientes de um sistema legado para um layout padronizado, com SQL e dados fictícios |
+| [etl-planilhas-python](https://github.com/henrique-camerlengo/etl-planilhas-python) | Unificação e validação de duas planilhas de clientes com Python: limpeza de CPF/CNPJ, telefones e datas, casamento por código, documento ou nome, e relatório de conflitos (dados fictícios) |
 
 **Em construção:**
 
-- `etl-planilhas-python`: scripts de limpeza e unificação de planilhas
 - `sql-exercicios`: exercícios de SQL, de CREATE/INSERT até window functions e CTEs
 - `modelagem-biblioteca-sql`: modelagem relacional completa, dicionário de dados, views e consultas analíticas
 - `pipeline-ibge-sidra`: pipeline de dados ponta a ponta com dados públicos do IBGE
